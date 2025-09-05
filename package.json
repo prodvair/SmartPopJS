@@ -1,0 +1,22 @@
+{
+  "name": "smart-pop-js",
+  "version": "0.0.1",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/prodvair/SmartPopJS.git"
+  },
+  "keywords": [
+    "SmartPopup"
+  ],
+  "author": "prodvair",
+  "license": "CC-BY-4.0",
+  "bugs": {
+    "url": "https://github.com/prodvair/SmartPopJS/issues"
+  },
+  "homepage": "https://github.com/prodvair/SmartPopJS#readme",
+  "description": ""
+}
